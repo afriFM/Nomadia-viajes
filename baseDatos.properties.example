@@ -1,0 +1,6 @@
+gestor=postgresql
+servidor=localhost
+puerto=1111
+baseDatos=Nomadia
+usuario=nombre
+clave=1234567

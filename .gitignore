@@ -1,0 +1,14 @@
+# Carpetas generadas automáticamente por NetBeans
+build/
+dist/
+nbproject/private/
+
+# Archivos temporales de sistema o editor
+*.class
+*.log
+*.bak
+*~
+*.swp
+.DS_Store
+Thumbs.db
+baseDatos.properties
